@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Slideshow</string>
+    <string name="caption1">Alcudia, Mallorca</string>
+    <string name="caption2">Old Alcudia, Mallorca</string>
+    <string name="caption3">Valldemosssa, Mallorca</string>
+    <string name="caption4">Soler, Mallorca</string>
+    <string name="caption5">Santanyi, Mallorca</string>
+</resources>
